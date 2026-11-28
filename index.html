@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rutuja Bhimrao Shid | AI & Data Science Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            canvas: '#090d16',
+            surface: '#111827',
+            surfaceHover: '#1a2438',
+            accent: '#38bdf8',
+            accentSecondary: '#818cf8',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #090d16;
+      color: #f1f5f9;
+    }
+    .glass-nav {
+      background: rgba(9, 13, 22, 0.8);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glow-orb {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(110px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .card-glow:hover {
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25), 0 18px 40px -15px rgba(2, 132, 199, 0.25);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500/30 selection:text-sky-200 relative overflow-x-hidden">
+
+  <!-- Ambient Background Glows -->
+  <div class="glow-orb w-96 h-96 bg-sky-500/15 -top-24 -left-24"></div>
+  <div class="glow-orb w-[28rem] h-[28rem] bg-indigo-500/15 top-64 -right-32"></div>
+
+  <!-- Navbar -->
+  <header class="glass-nav sticky top-0 z-40 border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-lg bg-gradient-to-br from-sky-400 to-indigo-500 text-slate-950 font-mono font-bold text-sm flex items-center justify-center shadow-lg shadow-sky-500/20 group-hover:scale-105 transition">
+          RS
+        </span>
+        <span class="font-semibold tracking-tight text-slate-100">
+          Rutuja<span class="text-sky-400">.ai</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm text-slate-300">
+        <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+        <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
+        <a href="#skills" class="hover:text-sky-400 transition">Skills & Creds</a>
+        <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button
+          id="openResumeBtn"
+          type="button"
+          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-slate-800/90 hover:bg-slate-700 text-slate-100 border border-slate-700/80 transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Resume
+        </button>
+        <a
+          href="#contact"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-sky-500 hover:bg-sky-400 text-slate-950 transition shadow-md shadow-sky-500/20"
+        >
+          Hire Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Hero Section -->
+    <section class="pt-14 pb-16 lg:pt-20 lg:pb-24 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-300 text-xs font-mono">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          B.Tech AI & Data Science (2026) • Open to Roles
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+          Rutuja Bhimrao Shid
+        </h1>
+
+        <p class="text-lg sm:text-xl font-medium text-sky-400">
+          AI & Data Science Engineer • Applied ML, Full-Stack & SQL
+        </p>
+
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Recent B.Tech graduate in AI & Data Science (8.20 CGPA) building practical AI systems, computer vision & web applications, and data-driven software. Hands-on experience in AI/ML internship work and SQL query optimization, with strong interest in AI engineering, software development, and client-facing growth roles.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3.5 pt-1">
+          <a
+            href="#projects"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-sky-500 hover:bg-sky-400 text-slate-950 transition shadow-lg shadow-sky-500/25"
+          >
+            Explore Projects
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+
+          <button
+            id="heroResumeBtn"
+            type="button"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-surface hover:bg-surfaceHover text-slate-100 border border-slate-700/90 transition cursor-pointer"
+          >
+            Preview / Download Resume
+          </button>
+
+          <a
+            href="https://github.com/rutuja1144"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-medium text-sm text-slate-300 hover:text-white bg-slate-900/70 hover:bg-slate-800/80 border border-slate-800 transition"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+            </svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Snapshot Card -->
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl bg-surface/90 border border-slate-800 p-6 sm:p-7 shadow-2xl space-y-5">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-400">Candidate Snapshot</p>
+              <p class="text-base font-semibold text-white mt-0.5">Pune & Hyderabad Ready</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/25 font-mono text-xs">
+              2026 Grad
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3.5">
+            <div class="rounded-xl bg-canvas/90 border border-slate-800/90 p-3.5">
+              <p class="text-2xl font-bold text-white font-mono">8.20</p>
+              <p class="text-xs text-slate-400 mt-0.5">B.Tech CGPA (AI & DS)</p>
+            </div>
+            <div class="rounded-xl bg-canvas/90 border border-slate-800/90 p-3.5">
+              <p class="text-2xl font-bold text-sky-400 font-mono">4★</p>
+              <p class="text-xs text-slate-400 mt-0.5">HackerRank C, C++ & SQL</p>
+            </div>
+            <div class="rounded-xl bg-canvas/90 border border-slate-800/90 p-3.5">
+              <p class="text-2xl font-bold text-indigo-400 font-mono">2</p>
+              <p class="text-xs text-slate-400 mt-0.5">Tech Internships</p>
+            </div>
+            <div class="rounded-xl bg-canvas/90 border border-slate-800/90 p-3.5">
+              <p class="text-2xl font-bold text-white font-mono">3+</p>
+              <p class="text-xs text-slate-400 mt-0.5">AI & Full-Stack Builds</p>
+            </div>
+          </div>
+
+          <div class="space-y-2 pt-1">
+            <p class="text-xs font-mono uppercase tracking-wider text-slate-400">Core Stack</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-800 text-sky-300 border border-slate-700/70">Python</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-800 text-sky-300 border border-slate-700/70">TensorFlow / Keras</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-800 text-sky-300 border border-slate-700/70">OpenCV</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-800 text-sky-300 border border-slate-700/70">Flask</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-800 text-sky-300 border border-slate-700/70">MySQL</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-800 text-sky-300 border border-slate-700/70">JS / HTML / CSS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 border-t border-slate-800/80">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-widest text-sky-400 mb-1.5">Featured Work</p>
+          <h2 class="text-3xl font-bold text-white tracking-tight">AI, ML & Web Projects</h2>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="inline-flex p-1 rounded-xl bg-surface border border-slate-800 self-start sm:self-auto" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-sky-500 text-slate-950 transition cursor-pointer">
+            All
+          </button>
+          <button type="button" data-filter="ai" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition cursor-pointer">
+            AI & ML
+          </button>
+          <button type="button" data-filter="fullstack" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition cursor-pointer">
+            Full-Stack & SQL
+          </button>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Project 1 -->
+        <article data-category="ai" class="project-card card-glow rounded-2xl bg-surface border border-slate-800 p-6 flex flex-col justify-between transition duration-200">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-500/10 text-sky-300 border border-sky-500/25">
+                Applied AI • Python
+              </span>
+              <span class="text-xs font-mono text-emerald-400">Active Build</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Autonomous Invoice & Contract Auditor</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              AI-assisted document auditing pipeline in Python designed to parse invoices and contracts, extract key terms and amounts, flag discrepancies, and streamline compliance verification.
+            </p>
+          </div>
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">Python</span>
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">Document AI</span>
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">Validation Logic</span>
+            </div>
+            <a
+              href="https://github.com/rutuja1144"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-medium text-sky-400 hover:text-sky-300 transition"
+            >
+              View on GitHub
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article data-category="fullstack ai" class="project-card card-glow rounded-2xl bg-surface border border-slate-800 p-6 flex flex-col justify-between transition duration-200">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-indigo-500/10 text-indigo-300 border border-indigo-500/25">
+                Flask • MySQL • AI
+              </span>
+              <span class="text-xs font-mono text-slate-400">Aug 2025</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">PC Simulator with AI Compatibility & Performance</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Web-based PC building and simulation platform featuring AI-driven hardware compatibility checks and performance estimation backed by Flask, Python, MySQL, and interactive frontend controls.
+            </p>
+          </div>
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">Flask</span>
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">MySQL</span>
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">HTML/CSS/JS</span>
+            </div>
+            <a
+              href="https://github.com/rutuja1144"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-medium text-sky-400 hover:text-sky-300 transition"
+            >
+              View on GitHub
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article data-category="ai" class="project-card card-glow rounded-2xl bg-surface border border-slate-800 p-6 flex flex-col justify-between transition duration-200">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-emerald-500/10 text-emerald-300 border border-emerald-500/25">
+                Computer Vision • CNN
+              </span>
+              <span class="text-xs font-mono text-slate-400">Jan 2025</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Rose Leaf Disease Detection Model</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Convolutional Neural Network (CNN) image classification model trained to identify rose leaf diseases from visual inputs using OpenCV preprocessing and TensorFlow/Keras deep learning pipelines.
+            </p>
+          </div>
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">TensorFlow / Keras</span>
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">OpenCV</span>
+              <span class="px-2 py-0.5 rounded text-xs font-mono bg-slate-900 text-slate-300 border border-slate-800">NumPy</span>
+            </div>
+            <a
+              href="https://github.com/rutuja1144"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-medium text-sky-400 hover:text-sky-300 transition"
+            >
+              View on GitHub
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="py-16 border-t border-slate-800/80 grid lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-7">
+        <p class="text-xs font-mono uppercase tracking-widest text-sky-400 mb-1.5">Industry Experience</p>
+        <h2 class="text-3xl font-bold text-white tracking-tight mb-8">Internships</h2>
+
+        <div class="relative border-l border-slate-800 ml-3 space-y-8 pl-7">
+          <!-- Internship 1 -->
+          <div class="relative">
+            <span class="w-3.5 h-3.5 rounded-full bg-sky-400 ring-4 ring-sky-400/20 absolute -left-[35px] top-1.5"></span>
+            <div class="rounded-2xl bg-surface border border-slate-800 p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <h3 class="text-lg font-bold text-white">AI / ML Intern</h3>
+                <span class="text-xs font-mono px-2.5 py-0.5 rounded bg-slate-800 text-sky-300">Dec 2025</span>
+              </div>
+              <p class="text-sm font-medium text-sky-400 mb-2.5">Codewonders Tech LLP • Kolhapur</p>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Worked on AI/ML workflows, model experimentation, data preprocessing, and integrating intelligent features with responsive web interfaces and user interaction improvements.
+              </p>
+            </div>
+          </div>
+
+          <!-- Internship 2 -->
+          <div class="relative">
+            <span class="w-3.5 h-3.5 rounded-full bg-indigo-400 ring-4 ring-indigo-400/20 absolute -left-[35px] top-1.5"></span>
+            <div class="rounded-2xl bg-surface border border-slate-800 p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <h3 class="text-lg font-bold text-white">SQL Developer Intern</h3>
+                <span class="text-xs font-mono px-2.5 py-0.5 rounded bg-slate-800 text-indigo-300">Jul 2024</span>
+              </div>
+              <p class="text-sm font-medium text-indigo-400 mb-2.5">TecSpeak IT Solution • Sangli</p>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Gained practical experience in relational database management, writing and optimizing SQL queries, and troubleshooting complex query performance issues.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education Column -->
+      <div class="lg:col-span-5">
+        <p class="text-xs font-mono uppercase tracking-widest text-sky-400 mb-1.5">Academic Background</p>
+        <h2 class="text-3xl font-bold text-white tracking-tight mb-8">Education</h2>
+
+        <div class="space-y-4">
+          <div class="rounded-2xl bg-surface border border-slate-800 p-5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono text-sky-400">Graduated 2026</span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">8.20 CGPA</span>
+            </div>
+            <h3 class="text-base font-bold text-white mt-1.5">B.Tech in Artificial Intelligence & Data Science</h3>
+            <p class="text-sm text-slate-300 mt-1">Annasaheb Dange College of Engineering & Technology, Ashta</p>
+          </div>
+
+          <div class="rounded-2xl bg-surface border border-slate-800 p-5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono text-slate-400">2022 • HSC</span>
+              <span class="text-xs font-mono text-slate-300">64.83%</span>
+            </div>
+            <h3 class="text-base font-bold text-white mt-1">Higher Secondary Certificate (XII)</h3>
+            <p class="text-sm text-slate-300 mt-0.5">Kusumtai Patil Mahavidyalay, Islampur</p>
+          </div>
+
+          <div class="rounded-2xl bg-surface border border-slate-800 p-5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono text-slate-400">2020 • SSC</span>
+              <span class="text-xs font-mono text-slate-300">92.00%</span>
+            </div>
+            <h3 class="text-base font-bold text-white mt-1">Secondary School Certificate (X)</h3>
+            <p class="text-sm text-slate-300 mt-0.5">Krantiveer Nagnath Anna Naikawadi Vidyalay, Nave Junekhed</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills, HackerRank & Certifications -->
+    <section id="skills" class="py-16 border-t border-slate-800/80">
+      <div class="mb-10">
+        <p class="text-xs font-mono uppercase tracking-widest text-sky-400 mb-1.5">Technical Capabilities</p>
+        <h2 class="text-3xl font-bold text-white tracking-tight">Skills, Coding Profile & Certifications</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Languages & Databases -->
+        <div class="rounded-2xl bg-surface border border-slate-800 p-6">
+          <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+            Languages, Web & Databases
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">Python</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">C / C++</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">OOP</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">MySQL</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">Flask</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">HTML5 & CSS3</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">JavaScript</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">Git & GitHub</span>
+          </div>
+        </div>
+
+        <!-- AI / ML & Data -->
+        <div class="rounded-2xl bg-surface border border-slate-800 p-6">
+          <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-indigo-400"></span>
+            AI, ML, CV & Analytics
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">Machine Learning</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">Deep Learning</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">NLP</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">Computer Vision</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">TensorFlow & Keras</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">OpenCV & NumPy</span>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-canvas text-slate-200 border border-slate-800">Power BI & Excel</span>
+          </div>
+        </div>
+
+        <!-- HackerRank & Certifications -->
+        <div class="rounded-2xl bg-surface border border-slate-800 p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-bold text-white mb-3 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Certifications & HackerRank
+            </h3>
+            <div class="rounded-xl bg-canvas border border-slate-800 p-3.5 mb-4">
+              <p class="text-xs font-mono text-amber-300">HackerRank • @rutujashid1144</p>
+              <p class="text-sm font-semibold text-white mt-0.5">4-Star Rating in C, C++ & SQL</p>
+            </div>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
+              <li class="flex items-start gap-2">
+                <span class="text-sky-400 mt-0.5">▸</span>
+                <span>NPTEL — Cloud Computing</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-400 mt-0.5">▸</span>
+                <span>NPTEL — Cloud Distributed Systems</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-400 mt-0.5">▸</span>
+                <span>VOIS — Machine Learning</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-400 mt-0.5">▸</span>
+                <span>Infosys Springboard — Artificial Intelligence</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-400 mt-0.5">▸</span>
+                <span>Edunet Foundation — Green Skill & AI</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 border-t border-slate-800/80">
+      <div class="rounded-3xl bg-gradient-to-br from-surface via-surface to-slate-900 border border-slate-800 p-7 sm:p-10 grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="text-xs font-mono uppercase tracking-widest text-sky-400">Get In Touch</p>
+          <h2 class="text-3xl font-bold text-white tracking-tight">Let's Connect for Roles & Collaborations</h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Actively exploring opportunities in AI/ML Engineering, Software Development, and Business Development across Pune, Hyderabad, and remote/hybrid setups.
+          </p>
+
+          <div class="space-y-2.5 pt-2 text-sm">
+            <div class="flex items-center justify-between rounded-xl bg-canvas/80 border border-slate-800/90 px-4 py-3">
+              <span class="text-slate-400 font-mono text-xs">GitHub</span>
+              <a href="https://github.com/rutuja1144" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-mono text-xs">
+                github.com/rutuja1144
+              </a>
+            </div>
+            <div class="flex items-center justify-between rounded-xl bg-canvas/80 border border-slate-800/90 px-4 py-3">
+              <span class="text-slate-400 font-mono text-xs">HackerRank</span>
+              <a href="https://www.hackerrank.com/profile/rutujashid1144" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-mono text-xs">
+                @rutujashid1144
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <form id="contactForm" class="lg:col-span-7 space-y-4 bg-canvas/70 border border-slate-800/90 rounded-2xl p-5 sm:p-6">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="senderName" class="block text-xs font-mono text-slate-300 mb-1.5">Your Name</label>
+              <input
+                id="senderName"
+                name="name"
+                type="text"
+                required
+                placeholder="Recruiter or Hiring Manager Name"
+                class="w-full rounded-xl bg-surface border border-slate-700/80 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400"
+              />
+            </div>
+            <div>
+              <label for="senderEmail" class="block text-xs font-mono text-slate-300 mb-1.5">Your Email</label>
+              <input
+                id="senderEmail"
+                name="email"
+                type="email"
+                required
+                placeholder="name@company.com"
+                class="w-full rounded-xl bg-surface border border-slate-700/80 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="roleType" class="block text-xs font-mono text-slate-300 mb-1.5">Opportunity / Topic</label>
+            <input
+              id="roleType"
+              name="topic"
+              type="text"
+              placeholder="e.g., AI Engineer, Associate Software Engineer, Business Development"
+              class="w-full rounded-xl bg-surface border border-slate-700/80 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400"
+            />
+          </div>
+
+          <div>
+            <label for="messageBox" class="block text-xs font-mono text-slate-300 mb-1.5">Message</label>
+            <textarea
+              id="messageBox"
+              name="message"
+              rows="4"
+              required
+              placeholder="Share role details, interview schedule, or collaboration notes..."
+              class="w-full rounded-xl bg-surface border border-slate-700/80 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-sky-500 hover:bg-sky-400 text-slate-950 transition cursor-pointer shadow-lg shadow-sky-500/20"
+          >
+            Send Inquiry
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-7 text-center text-xs text-slate-400 font-mono">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© <span id="yearSpan">2026</span> Rutuja Bhimrao Shid • AI & Data Science</p>
+      <p>Built with HTML, Tailwind CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Resume Preview Modal -->
+  <div
+    id="resumeModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resumeModalTitle"
+  >
+    <div class="bg-surface border border-slate-700 rounded-2xl max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-800">
+        <div>
+          <h3 id="resumeModalTitle" class="text-lg font-bold text-white">Resume — Rutuja Bhimrao Shid</h3>
+          <p class="text-xs text-slate-400 font-mono">B.Tech (AI & Data Science) • 2026 Graduate</p>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button
+            id="downloadResumeBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            Download .TXT
+          </button>
+          <button
+            id="closeResumeBtn"
+            type="button"
+            aria-label="Close resume modal"
+            class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition cursor-pointer"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5 text-sm text-slate-300 leading-relaxed">
+        <div class="border-b border-slate-800 pb-4">
+          <h4 class="text-2xl font-bold text-white">Rutuja Bhimrao Shid</h4>
+          <p class="text-sky-400 font-medium">AI & Data Science Engineer | Software & SQL Developer</p>
+          <p class="text-xs text-slate-400 font-mono mt-1">
+            GitHub: github.com/rutuja1144 • HackerRank: @rutujashid1144 • Target Locations: Pune, Hyderabad
+          </p>
+        </div>
+
+        <div>
+          <h5 class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-1.5">Education</h5>
+          <p class="font-semibold text-white">Bachelor of Technology (B.Tech) — Artificial Intelligence & Data Science (2026)</p>
+          <p class="text-slate-300">Annasaheb Dange College of Engineering & Technology, Ashta — CGPA: 8.20</p>
+          <p class="text-xs text-slate-400 mt-1">HSC (2022): Kusumtai Patil Mahavidyalay, Islampur (64.83%) • SSC (2020): Krantiveer Nagnath Anna Naikawadi Vidyalay, Nave Junekhed (92%)</p>
+        </div>
+
+        <div>
+          <h5 class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-1.5">Internship Experience</h5>
+          <div class="space-y-3">
+            <div>
+              <p class="font-semibold text-white">AI / ML Intern — Codewonders Tech LLP, Kolhapur (Dec 2025)</p>
+              <p class="text-slate-300 text-xs sm:text-sm">Worked on AI/ML workflows, model experimentation, data preprocessing, and user-focused application integration.</p>
+            </div>
+            <div>
+              <p class="font-semibold text-white">SQL Developer Intern — TecSpeak IT Solution, Sangli (Jul 2024)</p>
+              <p class="text-slate-300 text-xs sm:text-sm">Handled SQL data management, query optimization, and query troubleshooting.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h5 class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-1.5">Key Projects</h5>
+          <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm">
+            <li><strong class="text-white">Autonomous Invoice & Contract Auditor:</strong> Python-based AI auditing pipeline for parsing financial/contract documents and flagging anomalies.</li>
+            <li><strong class="text-white">PC Simulator with AI Compatibility & Performance Analysis (Aug 2025):</strong> Built using Flask, Python, HTML, CSS, JavaScript, and MySQL.</li>
+            <li><strong class="text-white">Rose Leaf Disease Detection Model (Jan 2025):</strong> CNN-based plant disease classifier built with Python, TensorFlow, Keras, OpenCV, and NumPy.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-1.5">Skills & Certifications</h5>
+          <p class="text-xs sm:text-sm"><strong class="text-white">Technical:</strong> Python, C, C++, OOP, MySQL, Flask, HTML, CSS, JavaScript, Machine Learning, Deep Learning, NLP, Computer Vision, TensorFlow, Keras, OpenCV, NumPy, Git, GitHub, Basic Excel & Power BI.</p>
+          <p class="text-xs sm:text-sm mt-1.5"><strong class="text-white">Achievements & Certifications:</strong> 4-Star in C, C++ & SQL on HackerRank; NPTEL Cloud Computing; NPTEL Cloud Distributed Systems; VOIS Machine Learning; Infosys Springboard AI; Edunet Foundation Green Skill & AI.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 border border-sky-500/40 text-slate-100 text-sm shadow-2xl"
+    role="status"
+    aria-live="polite"
+  >
+    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+    <span id="toastMessage">Action completed</span>
+  </div>
+
+  <script>
+    (function () {
+      document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+      // Toast helper
+      const toastEl = document.getElementById('toast');
+      const toastMsgEl = document.getElementById('toastMessage');
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastMsgEl.textContent = message;
+        toastEl.classList.remove('hidden');
+        toastEl.classList.add('flex');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('hidden');
+          toastEl.classList.remove('flex');
+        }, 3200);
+      }
+
+      // Project filtering
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          filterButtons.forEach((b) => {
+            b.classList.remove('bg-sky-500', 'text-slate-950');
+            b.classList.add('text-slate-300');
+          });
+          btn.classList.add('bg-sky-500', 'text-slate-950');
+          btn.classList.remove('text-slate-300');
+
+          projectCards.forEach((card) => {
+            const categories = (card.getAttribute('data-category') || '').split(' ');
+            if (filter === 'all' || categories.includes(filter)) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Resume Modal logic
+      const resumeModal = document.getElementById('resumeModal');
+      const openResumeBtn = document.getElementById('openResumeBtn');
+      const heroResumeBtn = document.getElementById('heroResumeBtn');
+      const closeResumeBtn = document.getElementById('closeResumeBtn');
+      const downloadResumeBtn = document.getElementById('downloadResumeBtn');
+
+      function openModal() {
+        resumeModal.classList.remove('hidden');
+        resumeModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        resumeModal.classList.add('hidden');
+        resumeModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      openResumeBtn.addEventListener('click', openModal);
+      heroResumeBtn.addEventListener('click', openModal);
+      closeResumeBtn.addEventListener('click', closeModal);
+
+      resumeModal.addEventListener('click', (e) => {
+        if (e.target === resumeModal) closeModal();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !resumeModal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+
+      downloadResumeBtn.addEventListener('click', () => {
+        const resumeText = [
+          'RUTUJA BHIMRAO SHID',
+          'AI & Data Science Engineer | Software & SQL Developer',
+          'GitHub: https://github.com/rutuja1144 | HackerRank: https://www.hackerrank.com/profile/rutujashid1144',
+          'Target Locations: Pune, Hyderabad',
+          '',
+          'EDUCATION',
+          '- B.Tech in Artificial Intelligence & Data Science (2026) — Annasaheb Dange College of Engineering & Technology, Ashta | CGPA: 8.20',
+          '- HSC (2022) — Kusumtai Patil Mahavidyalay, Islampur | 64.83%',
+          '- SSC (2020) — Krantiveer Nagnath Anna Naikawadi Vidyalay, Nave Junekhed | 92%',
+          '',
+          'INTERNSHIP EXPERIENCE',
+          '- AI / ML Intern — Codewonders Tech LLP, Kolhapur (Dec 2025): Worked on AI/ML workflows, model experimentation, preprocessing, and application integration.',
+          '- SQL Developer Intern — TecSpeak IT Solution, Sangli (Jul 2024): Worked on SQL data management, query optimization, and query troubleshooting.',
+          '',
+          'PROJECTS',
+          '- Autonomous Invoice & Contract Auditor: Python-based AI pipeline for auditing invoices and contracts.',
+          '- PC Simulator with AI Compatibility & Performance Analysis (Aug 2025): Built with Flask, Python, HTML, CSS, JavaScript, and MySQL.',
+          '- Rose Leaf Disease Detection Model (Jan 2025): CNN image classification model using Python, TensorFlow, Keras, OpenCV, and NumPy.',
+          '',
+          'SKILLS & CERTIFICATIONS',
+          '- Skills: Python, C, C++, OOP, MySQL, Flask, HTML, CSS, JavaScript, Machine Learning, Deep Learning, NLP, Computer Vision, TensorFlow, Keras, OpenCV, NumPy, Git, GitHub, Basic Excel & Power BI',
+          '- HackerRank: 4-Star in C, C++ & SQL (@rutujashid1144)',
+          '- Certifications: NPTEL Cloud Computing, NPTEL Cloud Distributed Systems, VOIS Machine Learning, Infosys Springboard AI, Edunet Foundation Green Skill & AI'
+        ].join('\n');
+
+        const blob = new Blob([resumeText], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'Rutuja_Bhimrao_Shid_Resume.txt';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+        showToast('Resume downloaded as .TXT');
+      });
+
+      // Contact form handler
+      const contactForm = document.getElementById('contactForm');
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById('senderName').value.trim();
+        contactForm.reset();
+        showToast(`Thank you${nameInput ? ', ' + nameInput : ''}! Your inquiry has been noted.`);
+      });
+    })();
+  </script>
+</body>
+</html>
